@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bounce Survival</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- START SCREEN -->
+<div id="startScreen">
+  <h1>🧱 Brick Breaker Survival</h1>
+  <p>Break all the bricks using the bouncing ball</p>
+  <p>Move paddle with ⬅️ ➡️ keys</p>
+  <button onclick="startGame()">Play Game</button>
+</div>
+
+<!-- GAME SCREEN -->
+<div id="gameScreen" style="display:none;">
+
+<h1>Bounce Survival 🟡</h1>
+
+<p>Score: <span id="score">0</span></p>
+
+<canvas id="game" width="400" height="500"></canvas>
+
+<p>⬅️ ➡️ Move paddle</p>
+
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
